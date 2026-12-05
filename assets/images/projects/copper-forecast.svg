@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="Copper Price Prediction Time Series">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#1b0c3b"/><stop offset="1" stop-color="#070412"/></radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7" stop-opacity=".35"/><stop offset="1" stop-color="#070412" stop-opacity="0"/></linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <g stroke="#2a164a" stroke-width="1">
+    <line x1="60" y1="110" x2="740" y2="110"/><line x1="60" y1="180" x2="740" y2="180"/>
+    <line x1="60" y1="250" x2="740" y2="250"/><line x1="60" y1="320" x2="740" y2="320"/>
+  </g>
+  <path d="M60 285 L130 262 L195 278 L265 215 L330 238 L395 190 L465 204 L535 148 L535 320 L60 320 Z" fill="url(#area)"/>
+  <g filter="url(#g)">
+    <polyline points="60,285 130,262 195,278 265,215 330,238 395,190 465,204 535,148" fill="none" stroke="#c084fc" stroke-width="3" stroke-linejoin="round"/>
+    <polyline points="535,148 595,126 655,142 730,98" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="7 6"/>
+    <circle cx="535" cy="148" r="6" fill="#ffffff" stroke="#e879f9" stroke-width="2"/>
+    <circle cx="730" cy="98" r="5" fill="#38bdf8"/>
+  </g>
+  <text x="40" y="48" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#c4b5fd" letter-spacing="1.6">COPPER PRICE PREDICTION • TIME SERIES</text>
+  <text x="40" y="388" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#9484a8">LSTM · GRU · BI-LSTM · JUPYTER NOTEBOOK</text>
+</svg>

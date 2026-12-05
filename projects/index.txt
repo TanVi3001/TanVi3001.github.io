@@ -1,85 +1,145 @@
 1:"$Sreact.fragment"
-2:I[7590,["654","static/chunks/654-39d8ac141a7fa2df.js","177","static/chunks/app/layout-cbb03b44940aa762.js"],"default"]
-3:I[7799,[],""]
-4:I[1563,[],""]
-5:I[654,["654","static/chunks/654-39d8ac141a7fa2df.js","974","static/chunks/app/page-408d730adb5ddf9f.js"],""]
-7:I[1614,[],"OutletBoundary"]
-9:I[2499,[],"AsyncMetadataOutlet"]
-b:I[1614,[],"ViewportBoundary"]
-d:I[1614,[],"MetadataBoundary"]
+2:I[8026,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-f1043c8d64af5f79.js"],"default"]
+3:I[9766,[],""]
+4:I[8924,[],""]
+5:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","974","static/chunks/app/page-11e152b9a03ea54e.js"],""]
+7:I[4431,[],"OutletBoundary"]
+9:I[5278,[],"AsyncMetadataOutlet"]
+b:I[4431,[],"ViewportBoundary"]
+d:I[4431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
-10:I[2685,[],""]
-:HL["/_next/static/css/730ea9c646b3f99a.css","style"]
-0:{"P":null,"b":"AZiRaP1Ov5T8S0_QEMi1k","p":"","c":["","projects",""],"i":false,"f":[[["",{"children":[["slug","projects","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/730ea9c646b3f99a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"vi","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Bỏ qua đến nội dung chính"}],["$","$L2",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","className":"content-page","children":["$","section",null,{"className":"page-hero container section-space","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"page-lead","children":"Đường dẫn này có thể đã thay đổi. Bạn có thể quay lại trang chủ để xem các dự án."}],["$","$L5",null,{"className":"neo-button primary","href":"/","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left","children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}]," Về trang chủ"]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"neo-footer","children":[["$","div",null,{"className":"container footer-grid","children":[["$","div",null,{"children":[["$","a",null,{"className":"neo-brand","href":"/","children":[["$","span",null,{"className":"brand-tile","children":"TV"}],"Lê Tấn Vĩ"]}],["$","p",null,{"children":"Hệ thống Thông tin · UIT"}]]}],["$","div",null,{"className":"footer-contact","children":[["$","p",null,{"className":"mono-label","children":"LIÊN HỆ"}],["$","a",null,{"href":"mailto:letanvi301@gmail.com","children":"letanvi301@gmail.com ↗"}],["$","div",null,{"children":[["$","a",null,{"href":"https://github.com/TanVi3001","target":"_blank","rel":"noopener noreferrer","children":"GitHub ↗"}],["$","a",null,{"href":"https://www.linkedin.com/in/t%E1%BA%A5n-v%C4%A9-198683355/","target":"_blank","rel":"noopener noreferrer","children":"LinkedIn ↗"}]]}]]}]]}],["$","div",null,{"className":"container footer-credit","children":[["$","span",null,{"children":"© 2026 Lê Tấn Vĩ"}],["$","span",null,{"children":"@TanVi3001"}]]}]]}]]}]}]]}],{"children":[["slug","projects","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-11:T1225,<section class="page-hero container section-space">
-      <p class="eyebrow">DỰ ÁN</p>
-      <h1>Dự án</h1>
-      <p class="page-lead">Các dự án phần mềm, machine learning và mô phỏng mình đã thực hiện. Mỗi dự án có mã nguồn trên GitHub.</p>
-    </section>
-    <section class="section-space section-border">
-      <div class="container project-list">
-        <article class="project-card-large reveal">
-          <div class="project-visual project-visual-purple"><img src="/assets/images/projects/drosophila-analysis.webp"
-              alt="Biểu đồ kết quả so sánh điều kiện mô phỏng Drosophila" width="1520" height="672" loading="lazy"><span
-              class="project-number">01</span></div>
-          <div class="project-card-content">
-            <div class="project-meta"><span>RESEARCH / DEVELOPER</span><span>2026</span></div>
-            <h2>In-silico Drosophila Parkinson's Disease Simulation</h2>
-            <p>Nghiên cứu mô phỏng phenotype vận động liên quan đến Parkinson trên ruồi giấm <em>Drosophila</em> bằng
-              computational modeling và simulation.</p>
-            <div class="project-points"><span>Musculoskeletal simulation</span><span>Neural
-                perturbation</span><span>Locomotion analysis</span><span>Reproducible experiments</span></div>
-            <div class="tag-row">
-              <span>Python</span><span>FlyGym</span><span>NeuroMechFly</span><span>MuJoCo</span><span>Data
-                Analysis</span>
-            </div><a class="button button-small button-primary"
-              href="https://github.com/TanVi3001/drosophila-pd-flygym-platform" target="_blank"
-              rel="noopener noreferrer">View on
-              GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="project-card-large project-card-reverse reveal">
-          <div class="project-visual project-visual-cyan"><img src="/assets/images/projects/supermarket-dashboard.webp"
-              alt="Dashboard báo cáo doanh thu của hệ thống quản lý siêu thị" width="1120" height="641"
-              loading="lazy"><span class="project-number">02</span></div>
-          <div class="project-card-content">
-            <div class="project-meta"><span>DEVELOPER</span><span>ACADEMIC PROJECT</span></div>
-            <h2>Smart Supermarket Management System</h2>
-            <p>Ứng dụng quản lý siêu thị với frontend, backend và cơ sở dữ liệu, tập trung vào sản phẩm, người dùng và
-              dữ liệu nghiệp vụ.</p>
-            <div class="project-points"><span>Database design</span><span>CRUD features</span><span>Business
-                logic</span><span>Backend API</span></div>
-            <div class="tag-row"><span>Java</span><span>Spring
-                Boot</span><span>React</span><span>Next.js</span><span>Oracle SQL</span></div><a
-              class="button button-small button-outline" href="https://github.com/TanVi3001/SieuThiThongMinh_Java"
-              target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="project-card-large reveal">
-          <div class="project-visual project-visual-orange"><img
-              src="/assets/images/projects/mnist-dataset-samples.webp"
-              alt="20 mẫu chữ số viết tay từ tập dữ liệu MNIST" width="1189" height="418" loading="lazy"><span
-              class="project-number">03</span></div>
-          <div class="project-card-content">
-            <div class="project-meta"><span>ML DEVELOPER / STUDENT RESEARCH</span><span>ACADEMIC PROJECT</span></div>
-            <h2>MNIST Handwritten Digit Recognition</h2>
-            <p>Ứng dụng Machine Learning nhận diện chữ số viết tay từ dataset MNIST, đi qua toàn bộ pipeline từ
-              preprocessing đến evaluation.</p>
-            <div class="project-points"><span>Data preprocessing</span><span>Training &amp; validation</span><span>Model
-                evaluation</span><span>Visualization</span></div>
-            <div class="tag-row"><span>Python</span><span>Neural Network</span><span>MLP</span><span>Computer
-                Vision</span><span>NumPy</span><span>Matplotlib</span></div><a
-              class="button button-small button-outline" href="https://github.com/TanVi3001/MNIST_MLP_Pytorch"
-              target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+10:I[7150,[],""]
+:HL["/_next/static/css/5ecc7cabccf84bc3.css","style"]
+0:{"P":null,"b":"Q3Wck9WS0xKag4bme1jVq","p":"","c":["","projects",""],"i":false,"f":[[["",{"children":[["slug","projects","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5ecc7cabccf84bc3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"vi","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Bỏ qua đến nội dung chính"}],["$","$L2",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","className":"content-page","children":["$","section",null,{"className":"page-hero container section-space","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"page-lead","children":"Đường dẫn này có thể đã thay đổi. Bạn có thể quay lại trang chủ để xem các dự án."}],["$","$L5",null,{"className":"neo-button primary","href":"/","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left","children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}]," Về trang chủ"]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"neo-footer","children":[["$","div",null,{"className":"container cosmic-footer-banner","children":["$","img",null,{"src":"/assets/cosmic/profile-footer.svg","alt":"Code in silence. Let your results make the noise. — TanVi3001 / UIT","loading":"lazy"}]}],["$","div",null,{"className":"container footer-grid","children":[["$","div",null,{"children":[["$","a",null,{"className":"neo-brand","href":"/","children":[["$","span",null,{"className":"brand-tile","children":"TV"}],"Lê Tấn Vĩ"]}],["$","p",null,{"children":"Hệ thống Thông tin · UIT · Deep Learning & SolMEV"}]]}],["$","div",null,{"className":"footer-contact","children":[["$","p",null,{"className":"mono-label","children":"LIÊN HỆ"}],["$","a",null,{"href":"mailto:letanvi301@gmail.com","children":"letanvi301@gmail.com ↗"}],["$","div",null,{"children":[["$","a",null,{"href":"https://github.com/TanVi3001","target":"_blank","rel":"noopener noreferrer","children":"GitHub ↗"}],["$","a",null,{"href":"https://www.facebook.com/vi.tan.7982780/","target":"_blank","rel":"noopener noreferrer","children":"Facebook ↗"}],["$","a",null,{"href":"https://www.instagram.com/tvi3001/","target":"_blank","rel":"noopener noreferrer","children":"Instagram ↗"}],["$","a",null,{"href":"https://www.linkedin.com/in/t%E1%BA%A5n-v%C4%A9-198683355/","target":"_blank","rel":"noopener noreferrer","children":"LinkedIn ↗"}]]}]]}]]}],["$","div",null,{"className":"container footer-credit","children":[["$","span",null,{"children":"© 2026 Lê Tấn Vĩ · Cosmic Neural Observatory"}],["$","span",null,{"children":"@TanVi3001"}]]}]]}]]}]}]]}],{"children":[["slug","projects","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:T2018,<section class="page-hero container section-space">
+  <p class="eyebrow">✦ PINNED REPOSITORIES · 06 PROJECTS</p>
+  <h1>Dự án nổi bật</h1>
+  <p class="page-lead">Toàn bộ 6 dự án đã ghim trên GitHub @TanVi3001 — bao gồm Computational Neuroscience, MEV Verification, Phần mềm Java, Data Warehouse/OLAP, Power BI và Machine Learning.</p>
+</section>
+<section class="section-space section-border">
+  <div class="container project-list">
+
+    <article class="project-card-large reveal">
+      <div class="project-visual project-visual-purple">
+        <img src="/assets/images/projects/drosophila-analysis.webp" alt="Biểu đồ kết quả mô phỏng Drosophila trong FlyGym" width="1520" height="672" loading="lazy">
+        <span class="project-number">01</span>
       </div>
-    </section>
+      <div class="project-card-content">
+        <div class="project-meta"><span>RESEARCH · COMPUTATIONAL NEUROSCIENCE</span><span>PYTHON</span></div>
+        <h2>drosophila-pd-neural-disease</h2>
+        <p>Các thí nghiệm gây nhiễu bệnh thần kinh bằng máy tính có ràng buộc bằng chứng đối với chuyển động của ruồi giấm <em>Drosophila</em> trong FlyGym.</p>
+        <div class="project-points">
+          <span>Neural perturbation</span><span>FlyGym &amp; MuJoCo</span><span>Locomotion analysis</span><span>Evidence-constrained</span>
+        </div>
+        <div class="tag-row">
+          <span>Python</span><span>FlyGym</span><span>NeuroMechFly</span><span>MuJoCo</span><span>Data Analysis</span>
+        </div>
+        <a class="button button-small button-primary" href="https://github.com/TanVi3001/drosophila-pd-neural-disease" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card-large project-card-reverse reveal">
+      <div class="project-visual project-visual-purple">
+        <img src="/assets/images/projects/sandwich-mev.svg" alt="Quy trình xác minh giao dịch sandwich trên Ethereum" width="800" height="420" loading="lazy">
+        <span class="project-number">02</span>
+      </div>
+      <div class="project-card-content">
+        <div class="project-meta"><span>MEV RESEARCH · BLOCKCHAIN</span><span>PYTHON</span></div>
+        <h2>sandwich-verification</h2>
+        <p>Offline sandwich verification research: versioned counterfactuals, synthetic fixtures, and read-only Ethereum ingestion.</p>
+        <div class="project-points">
+          <span>Versioned counterfactuals</span><span>Synthetic fixtures</span><span>Ethereum ingestion</span><span>Offline verification</span>
+        </div>
+        <div class="tag-row">
+          <span>Python</span><span>MEV</span><span>Ethereum</span><span>SolMEV Research</span>
+        </div>
+        <a class="button button-small button-primary" href="https://github.com/TanVi3001/sandwich-verification" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card-large reveal">
+      <div class="project-visual project-visual-cyan">
+        <img src="/assets/images/projects/supermarket-dashboard.webp" alt="Dashboard hệ thống quản trị siêu thị thông minh" width="1120" height="641" loading="lazy">
+        <span class="project-number">03</span>
+      </div>
+      <div class="project-card-content">
+        <div class="project-meta"><span>DESKTOP SOFTWARE · RETAIL</span><span>JAVA</span></div>
+        <h2>SieuThiThongMinh_Java</h2>
+        <p>Đề tài "Xây dựng Hệ thống Quản trị Siêu thị Thông Minh" là một dự án phần mềm Desktop toàn diện, được thiết kế chuyên biệt để giải quyết bài toán vận hành của mô hình bán lẻ trực tuyến hiện đại.</p>
+        <div class="project-points">
+          <span>Database design</span><span>POS &amp; Inventory</span><span>Business logic</span><span>Desktop UI</span>
+        </div>
+        <div class="tag-row">
+          <span>Java</span><span>Oracle SQL</span><span>Desktop App</span><span>Management System</span>
+        </div>
+        <a class="button button-small button-outline" href="https://github.com/TanVi3001/SieuThiThongMinh_Java" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card-large project-card-reverse reveal">
+      <div class="project-visual project-visual-purple">
+        <img src="/assets/images/projects/dw-olap.svg" alt="Khối dữ liệu đa chiều Data Warehouse và OLAP" width="800" height="420" loading="lazy">
+        <span class="project-number">04</span>
+      </div>
+      <div class="project-card-content">
+        <div class="project-meta"><span>DATA ENGINEERING · BI</span><span>JUPYTER NOTEBOOK</span></div>
+        <h2>DW-OLAP</h2>
+        <p>Thiết kế kho dữ liệu (Data Warehouse), xây dựng quy trình ETL, lược đồ sao (Star Schema) và phân tích đa chiều OLAP phục vụ khai phá dữ liệu kinh doanh.</p>
+        <div class="project-points">
+          <span>Data Warehouse</span><span>Star Schema</span><span>ETL Pipeline</span><span>OLAP Cube</span>
+        </div>
+        <div class="tag-row">
+          <span>Jupyter Notebook</span><span>Python</span><span>SQL</span><span>OLAP</span>
+        </div>
+        <a class="button button-small button-outline" href="https://github.com/TanVi3001/DW-OLAP" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card-large reveal">
+      <div class="project-visual project-visual-purple">
+        <img src="/assets/images/projects/pbi-analytics.svg" alt="Contoso Power BI Dashboards and Analysis" width="800" height="420" loading="lazy">
+        <span class="project-number">05</span>
+      </div>
+      <div class="project-card-content">
+        <div class="project-meta"><span>DATA ANALYTICS · DASHBOARD</span><span>POWER BI</span></div>
+        <h2>PBI-Data-Analyst</h2>
+        <p>Contoso Power BI dashboards and analysis — trực quan hóa KPI doanh thu, biên lợi nhuận, hành vi khách hàng và xu hướng bán lẻ tương tác.</p>
+        <div class="project-points">
+          <span>Contoso dataset</span><span>DAX measures</span><span>Interactive KPIs</span><span>Business insights</span>
+        </div>
+        <div class="tag-row">
+          <span>Power BI</span><span>DAX</span><span>Data Analysis</span><span>Dashboard</span>
+        </div>
+        <a class="button button-small button-outline" href="https://github.com/TanVi3001/PBI-Data-Analyst" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card-large project-card-reverse reveal">
+      <div class="project-visual project-visual-orange">
+        <img src="/assets/images/projects/copper-forecast.svg" alt="Dự báo chuỗi thời gian giá đồng" width="800" height="420" loading="lazy">
+        <span class="project-number">06</span>
+      </div>
+      <div class="project-card-content">
+        <div class="project-meta"><span>MACHINE LEARNING · TIME SERIES</span><span>JUPYTER NOTEBOOK</span></div>
+        <h2>cooper_price_prediction_project</h2>
+        <p>Dự án dự báo giá đồng (Copper Price Prediction) sử dụng các mô hình chuỗi thời gian và học sâu với quy trình tiền xử lý dữ liệu và đánh giá thực nghiệm.</p>
+        <div class="project-points">
+          <span>Time Series</span><span>Feature engineering</span><span>Model evaluation</span><span>Forecasting</span>
+        </div>
+        <div class="tag-row">
+          <span>Jupyter Notebook</span><span>Python</span><span>Deep Learning</span><span>Forecasting</span>
+        </div>
+        <a class="button button-small button-outline" href="https://github.com/lancelotviendangkhoa710/cooper_price_prediction_project" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+  </div>
+</section>
 6:[["$","main",null,{"id":"main-content","className":"content-page content-projects","dangerouslySetInnerHTML":{"__html":"$11"}}],"$L12"]
-13:I[6012,["182","static/chunks/app/%5Bslug%5D/page-23b00d1cfe1e47ad.js"],"default"]
+13:I[966,["182","static/chunks/app/%5Bslug%5D/page-0473ab00803c0c1b.js"],"default"]
 12:["$","$L13",null,{"page":"projects"}]
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-14:I[1931,[],"IconMark"]
-a:{"metadata":[["$","title","0",{"children":"Dự án · Lê Tấn Vĩ"}],["$","meta","1",{"name":"description","content":"Portfolio của Lê Tấn Vĩ, sinh viên Hệ thống Thông tin tại UIT. Dự án Data Analytics, Computer Vision, Time Series và nghiên cứu Drosophila."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L14","3",{}]],"error":null,"digest":"$undefined"}
+14:I[622,[],"IconMark"]
+a:{"metadata":[["$","title","0",{"children":"Dự án · Lê Tấn Vĩ"}],["$","meta","1",{"name":"description","content":"Portfolio của Lê Tấn Vĩ (@TanVi3001), sinh viên Hệ thống Thông tin tại UIT. Deep Learning, Data Analytics, Drosophila FlyGym, Power BI, DW-OLAP và MEV Research."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L14","3",{}]],"error":null,"digest":"$undefined"}
 f:"$a:metadata"

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="Sandwich Verification MEV Research">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#1b0c3b"/><stop offset="1" stop-color="#070412"/></radialGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <g transform="translate(110 130)" filter="url(#g)">
+    <!-- Front-run block -->
+    <rect x="0" y="32" width="150" height="96" rx="12" fill="#180a34" stroke="#e879f9" stroke-width="2"/>
+    <text x="75" y="72" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#f0abfc">TX[i-1]</text>
+    <text x="75" y="98" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#c4b5fd">FRONT-RUN</text>
+    <!-- Victim block -->
+    <rect x="215" y="16" width="150" height="128" rx="12" fill="#23104c" stroke="#38bdf8" stroke-width="2.2"/>
+    <text x="290" y="72" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#bae6fd">VICTIM TX</text>
+    <text x="290" y="100" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#e9d5ff">COUNTERFACTUAL</text>
+    <!-- Back-run block -->
+    <rect x="430" y="32" width="150" height="96" rx="12" fill="#180a34" stroke="#a855f7" stroke-width="2"/>
+    <text x="505" y="72" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#d8b4fe">TX[i+1]</text>
+    <text x="505" y="98" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#c4b5fd">BACK-RUN</text>
+    <!-- Flow arrows -->
+    <line x1="150" y1="80" x2="215" y2="80" stroke="#f0abfc" stroke-width="2" stroke-dasharray="5 5"/>
+    <line x1="365" y1="80" x2="430" y2="80" stroke="#a855f7" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+  <text x="40" y="48" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#c4b5fd" letter-spacing="1.6">SANDWICH VERIFICATION • MEV RESEARCH</text>
+  <text x="40" y="388" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#9484a8">ETHEREUM INGESTION · COUNTERFACTUALS · PYTHON</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="DW-OLAP 3D Data Warehouse Cube">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#1b0c3b"/><stop offset="1" stop-color="#070412"/></radialGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <g transform="translate(400 205)" filter="url(#g)">
+    <polygon points="0,-105 98,-52 0,0 -98,-52" fill="#8b5cf6" fill-opacity=".28" stroke="#e9d5ff" stroke-width="1.6"/>
+    <polygon points="-98,-52 0,0 0,105 -98,52" fill="#6d28d9" fill-opacity=".30" stroke="#c084fc" stroke-width="1.5"/>
+    <polygon points="0,0 98,-52 98,52 0,105" fill="#4c1d95" fill-opacity=".38" stroke="#f0abfc" stroke-width="1.5"/>
+    <!-- Internal OLAP Cube Grid -->
+    <line x1="-49" y1="-78" x2="49" y2="-26" stroke="#d8b4fe" stroke-opacity=".6"/>
+    <line x1="49" y1="-78" x2="-49" y2="-26" stroke="#d8b4fe" stroke-opacity=".6"/>
+    <line x1="-98" y1="0" x2="0" y2="52" stroke="#c084fc" stroke-opacity=".55"/>
+    <line x1="98" y1="0" x2="0" y2="52" stroke="#f0abfc" stroke-opacity=".55"/>
+    <line x1="-49" y1="-26" x2="-49" y2="78" stroke="#c084fc" stroke-opacity=".55"/>
+    <line x1="49" y1="-26" x2="49" y2="78" stroke="#f0abfc" stroke-opacity=".55"/>
+    <circle cx="0" cy="0" r="6" fill="#38bdf8"/>
+    <circle cx="0" cy="-105" r="4.5" fill="#f5d0fe"/>
+    <circle cx="98" cy="-52" r="4.5" fill="#bae6fd"/>
+    <circle cx="-98" cy="-52" r="4.5" fill="#e879f9"/>
+  </g>
+  <text x="40" y="48" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#c4b5fd" letter-spacing="1.6">DW-OLAP • MULTIDIMENSIONAL CUBE</text>
+  <text x="40" y="388" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#9484a8">ETL PIPELINE · STAR SCHEMA · SLICE &amp; DICE</text>
+</svg>

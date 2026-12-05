@@ -313,3 +313,292 @@ button:focus-visible,a:focus-visible {outline: 2px solid var(--purple); outline-
   html {scroll-behavior: auto;}
   *,*:before,*:after {animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important;}
 }
+
+/* =====================================================================
+   COSMIC PURPLE OBSERVATORY THEME (Synced with github.com/TanVi3001)
+   ===================================================================== */
+:root {
+  --background: #05020e;
+  --secondary-background: #0b0519;
+  --foreground: #f5f3ff;
+  --main: #d8b4fe;
+  --border: #4c2a85;
+  --ring: #a855f7;
+  --purple: #c084fc;
+  --muted: #b9abc9;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 75% 45% at 15% 8%, rgba(124, 58, 237, 0.22), transparent 65%),
+    radial-gradient(ellipse 65% 42% at 86% 14%, rgba(232, 121, 249, 0.14), transparent 62%),
+    radial-gradient(ellipse 70% 50% at 50% 88%, rgba(109, 40, 217, 0.18), transparent 68%),
+    #05020e;
+  background-attachment: fixed;
+}
+
+.neo-header {
+  background: rgba(7, 3, 18, 0.78);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.32);
+  box-shadow: 0 4px 30px rgba(124, 58, 237, 0.12);
+}
+.brand-tile {
+  background: linear-gradient(135deg, #2e1065, #7c3aed);
+  border-color: rgba(216, 180, 254, 0.55);
+  color: #ffffff;
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.45);
+}
+.neo-nav .nav-github {
+  border-color: rgba(168, 85, 247, 0.5);
+  background: rgba(124, 58, 237, 0.12);
+}
+.neo-nav .nav-github:hover {
+  border-color: #e879f9;
+  background: rgba(168, 85, 247, 0.25);
+  box-shadow: 0 0 16px rgba(168, 85, 247, 0.35);
+}
+
+.cosmic-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(168, 85, 247, 0.5);
+  background: rgba(124, 58, 237, 0.14);
+  color: #e9d5ff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+.hero-identity img {
+  border-radius: 12px;
+  border: 1.5px solid rgba(192, 132, 252, 0.65);
+  box-shadow: 0 0 22px rgba(168, 85, 247, 0.35);
+}
+.hero-identity strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: #e879f9;
+}
+.cosmic-title {
+  background: linear-gradient(120deg, #ffffff 10%, #e9d5ff 55%, #e879f9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.neo-button.primary,
+.content-page .button-primary {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  border-color: #c084fc;
+  color: #ffffff;
+  box-shadow: 0 0 22px rgba(124, 58, 237, 0.42);
+}
+.neo-button.primary:hover,
+.content-page .button-primary:hover {
+  background: linear-gradient(135deg, #8b5cf6, #c084fc);
+  color: #ffffff;
+  box-shadow: 0 0 30px rgba(168, 85, 247, 0.62);
+}
+
+.neural-window {
+  background: rgba(11, 5, 25, 0.88);
+  border: 1px solid rgba(139, 92, 246, 0.58);
+  border-radius: 16px;
+  box-shadow: 0 0 38px rgba(124, 58, 237, 0.24), inset 0 0 24px rgba(139, 92, 246, 0.08);
+}
+.window-bar {
+  border-bottom: 1px solid rgba(139, 92, 246, 0.28);
+  background: rgba(25, 11, 56, 0.65);
+}
+
+.cosmic-divider {
+  padding-block: 6px;
+}
+.cosmic-divider img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.home-section {
+  border-top: 0;
+  padding-block: 44px;
+}
+
+.cosmic-card {
+  position: relative;
+  background: linear-gradient(155deg, rgba(25, 11, 56, 0.82), rgba(9, 4, 22, 0.92));
+  border: 1px solid rgba(139, 92, 246, 0.48);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(5, 2, 14, 0.65), 0 0 22px rgba(124, 58, 237, 0.12);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+.cosmic-card:hover {
+  border-color: rgba(232, 121, 249, 0.78);
+  box-shadow: 0 12px 38px rgba(5, 2, 14, 0.72), 0 0 32px rgba(168, 85, 247, 0.28);
+  transform: translateY(-3px);
+}
+
+.cosmic-project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+.project-tile {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.project-tile-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #090416;
+  border-bottom: 1px solid rgba(139, 92, 246, 0.35);
+  overflow: hidden;
+}
+.project-tile-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.project-tile:hover .project-tile-media img {
+  transform: scale(1.03);
+}
+.tile-index,
+.tile-lang {
+  position: absolute;
+  top: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(9, 4, 22, 0.84);
+  border: 1px solid rgba(168, 85, 247, 0.55);
+  color: #e9d5ff;
+}
+.tile-index { left: 12px; }
+.tile-lang { right: 12px; color: #f0abfc; }
+.project-tile-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.project-tile-body h3 {
+  font-size: 21px;
+  margin: 0 0 10px;
+  word-break: break-word;
+}
+.project-tile-body h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.project-tile-body h3 a:hover {
+  color: #f0abfc;
+}
+.project-tile-desc {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  flex: 1;
+}
+
+.telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.telemetry-grid img,
+.telemetry-full img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+}
+.telemetry-full {
+  margin-bottom: 20px;
+}
+.telemetry-full:last-child {
+  margin-bottom: 0;
+}
+
+.about-cosmic-shell {
+  padding: 42px;
+}
+.about-cosmic-shell:hover {
+  transform: none;
+}
+.tech-grid-shell {
+  padding: 32px;
+}
+.tech-grid-shell:hover {
+  transform: none;
+}
+.cosmic-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 16px;
+}
+.tech-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 12px;
+  border-radius: 12px;
+  background: rgba(11, 5, 25, 0.78);
+  border: 1px solid rgba(139, 92, 246, 0.34);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #ede9fe;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.tech-chip:hover {
+  border-color: #e879f9;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.32);
+}
+
+.home-notes.cosmic-card {
+  margin-bottom: 56px;
+}
+.home-notes.cosmic-card:hover {
+  transform: none;
+}
+
+.cosmic-footer-banner {
+  margin-bottom: 28px;
+}
+.cosmic-footer-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+}
+
+.content-page .project-card-large {
+  background: linear-gradient(155deg, rgba(25, 11, 56, 0.84), rgba(9, 4, 22, 0.94));
+  border: 1px solid rgba(139, 92, 246, 0.5);
+  border-radius: 16px;
+  box-shadow: 0 0 26px rgba(124, 58, 237, 0.15);
+}
+
+@media (max-width: 850px) {
+  .cosmic-project-grid,
+  .telemetry-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-cosmic-shell,
+  .tech-grid-shell {
+    padding: 24px;
+  }
+}
