@@ -1,64 +1,99 @@
 1:"$Sreact.fragment"
-2:I[8026,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-f1043c8d64af5f79.js"],"default"]
+2:I[727,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-6873ed8b298781f1.js"],"default"]
 3:I[9766,[],""]
 4:I[8924,[],""]
-5:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","974","static/chunks/app/page-11e152b9a03ea54e.js"],""]
+5:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","974","static/chunks/app/page-c8b2d338db6943d2.js"],""]
 7:I[4431,[],"OutletBoundary"]
 9:I[5278,[],"AsyncMetadataOutlet"]
 b:I[4431,[],"ViewportBoundary"]
 d:I[4431,[],"MetadataBoundary"]
 e:"$Sreact.suspense"
 10:I[7150,[],""]
-:HL["/_next/static/css/5ecc7cabccf84bc3.css","style"]
-0:{"P":null,"b":"Q3Wck9WS0xKag4bme1jVq","p":"","c":["","experience",""],"i":false,"f":[[["",{"children":[["slug","experience","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5ecc7cabccf84bc3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"vi","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Bỏ qua đến nội dung chính"}],["$","$L2",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","className":"content-page","children":["$","section",null,{"className":"page-hero container section-space","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"page-lead","children":"Đường dẫn này có thể đã thay đổi. Bạn có thể quay lại trang chủ để xem các dự án."}],["$","$L5",null,{"className":"neo-button primary","href":"/","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left","children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}]," Về trang chủ"]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"neo-footer","children":[["$","div",null,{"className":"container cosmic-footer-banner","children":["$","img",null,{"src":"/assets/cosmic/profile-footer.svg","alt":"Code in silence. Let your results make the noise. — TanVi3001 / UIT","loading":"lazy"}]}],["$","div",null,{"className":"container footer-grid","children":[["$","div",null,{"children":[["$","a",null,{"className":"neo-brand","href":"/","children":[["$","span",null,{"className":"brand-tile","children":"TV"}],"Lê Tấn Vĩ"]}],["$","p",null,{"children":"Hệ thống Thông tin · UIT · Deep Learning & SolMEV"}]]}],["$","div",null,{"className":"footer-contact","children":[["$","p",null,{"className":"mono-label","children":"LIÊN HỆ"}],["$","a",null,{"href":"mailto:letanvi301@gmail.com","children":"letanvi301@gmail.com ↗"}],["$","div",null,{"children":[["$","a",null,{"href":"https://github.com/TanVi3001","target":"_blank","rel":"noopener noreferrer","children":"GitHub ↗"}],["$","a",null,{"href":"https://www.facebook.com/vi.tan.7982780/","target":"_blank","rel":"noopener noreferrer","children":"Facebook ↗"}],["$","a",null,{"href":"https://www.instagram.com/tvi3001/","target":"_blank","rel":"noopener noreferrer","children":"Instagram ↗"}],["$","a",null,{"href":"https://www.linkedin.com/in/t%E1%BA%A5n-v%C4%A9-198683355/","target":"_blank","rel":"noopener noreferrer","children":"LinkedIn ↗"}]]}]]}]]}],["$","div",null,{"className":"container footer-credit","children":[["$","span",null,{"children":"© 2026 Lê Tấn Vĩ · Cosmic Neural Observatory"}],["$","span",null,{"children":"@TanVi3001"}]]}]]}]]}]}]]}],{"children":[["slug","experience","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
-12:I[966,["182","static/chunks/app/%5Bslug%5D/page-0473ab00803c0c1b.js"],"default"]
-11:Ta63,<section class="page-hero container section-space">
-      <p class="eyebrow">HỌC TẬP &amp; NGHIÊN CỨU</p>
-      <h1>Học tập &amp; nghiên cứu</h1>
-      <p class="page-lead">Các dự án học thuật và hoạt động nghiên cứu mình đang tham gia.</p>
-    </section>
-    <section class="section-space section-border">
-      <div class="container timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-date"><strong>2026</strong><span>Research project</span></div>
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <p class="eyebrow">CURRENT RESEARCH</p>
-            <h2>Drosophila Parkinson's Disease Simulation</h2>
-            <p class="timeline-company">Đơn vị: Dự án nghiên cứu học thuật cá nhân</p>
-            <p class="timeline-role">Role: <strong>Research / Developer</strong></p>
-            <ul class="check-list">
-              <li>Xây dựng simulation pipeline.</li>
-              <li>Làm việc với FlyGym / NeuroMechFly.</li>
-              <li>Thử nghiệm neural và motor perturbation.</li>
-              <li>Phân tích locomotion phenotype.</li>
-              <li>Xây dựng các experiment có khả năng reproducible.</li>
-            </ul>
-            <div class="tag-row"><span>Research</span><span>Simulation</span><span>Data</span><span>AI</span></div>
-          </div>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date"><strong>2025—2026</strong><span>Academic projects</span></div>
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <p class="eyebrow">UNIVERSITY OF INFORMATION TECHNOLOGY</p>
-            <h2>Student Developer / Research Student</h2>
-            <p class="timeline-company">Đơn vị: University of Information Technology – VNU-HCM</p>
-            <p class="timeline-role">Role: <strong>Third-year student · Management Information Systems</strong></p>
-            <ul class="check-list">
-              <li>Thực hiện software development projects.</li>
-              <li>Xây dựng database projects và data analysis workflows.</li>
-              <li>Học và thử nghiệm machine learning, computer vision.</li>
-              <li>Tham gia các hoạt động nghiên cứu khoa học.</li>
-            </ul>
-            <div class="tag-row"><span>Development</span><span>Database</span><span>Data</span><span>AI</span></div>
-          </div>
-        </article>
+:HL["/_next/static/css/55159c66ac6cf615.css","style"]
+0:{"P":null,"b":"wA0dNra2AjXT76GWK18L9","p":"","c":["","experience",""],"i":false,"f":[[["",{"children":[["slug","experience","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/55159c66ac6cf615.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"vi","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Bỏ qua đến nội dung chính"}],["$","$L2",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main-content","className":"content-page","children":["$","section",null,{"className":"page-hero container section-space","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"page-lead","children":"Đường dẫn này có thể đã thay đổi. Bạn có thể quay lại trang chủ để xem các dự án."}],["$","$L5",null,{"className":"neo-button primary","href":"/","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":17,"height":17,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left","children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}]," Về trang chủ"]}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"neo-footer","children":[["$","div",null,{"className":"container cosmic-footer-banner","children":["$","img",null,{"src":"/assets/cosmic/profile-footer.svg","alt":"Code in silence. Let your results make the noise. — TanVi3001 / UIT","loading":"lazy"}]}],["$","div",null,{"className":"container footer-grid","children":[["$","div",null,{"children":[["$","a",null,{"className":"neo-brand","href":"/","children":[["$","span",null,{"className":"brand-tile","children":"TV"}],"Lê Tấn Vĩ"]}],["$","p",null,{"children":"Hệ thống Thông tin · UIT · Deep Learning & SolMEV"}]]}],["$","div",null,{"className":"footer-contact","children":[["$","p",null,{"className":"mono-label","children":"LIÊN HỆ"}],["$","a",null,{"href":"mailto:letanvi301@gmail.com","children":"letanvi301@gmail.com ↗"}],["$","div",null,{"children":[["$","a",null,{"href":"https://github.com/TanVi3001","target":"_blank","rel":"noopener noreferrer","children":"GitHub ↗"}],["$","a",null,{"href":"https://www.facebook.com/vi.tan.7982780/","target":"_blank","rel":"noopener noreferrer","children":"Facebook ↗"}],["$","a",null,{"href":"https://www.instagram.com/tvi3001/","target":"_blank","rel":"noopener noreferrer","children":"Instagram ↗"}],["$","a",null,{"href":"https://www.linkedin.com/in/t%E1%BA%A5n-v%C4%A9-198683355/","target":"_blank","rel":"noopener noreferrer","children":"LinkedIn ↗"}]]}]]}]]}],["$","div",null,{"className":"container footer-credit","children":[["$","span",null,{"children":"© 2026 Lê Tấn Vĩ · Cosmic Neural Observatory"}],["$","span",null,{"children":"@TanVi3001"}]]}]]}]]}]}]]}],{"children":[["slug","experience","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:T179a,<section class="page-hero container section-space">
+  <p class="eyebrow">✦ HỌC TẬP &amp; NGHIÊN CỨU · TIMELINE</p>
+  <h1>Học tập &amp; nghiên cứu</h1>
+  <p class="page-lead">Hành trình học tập tại UIT cùng các hướng nghiên cứu và dự án thực tế về Computational Neuroscience, MEV Verification, Data Analytics &amp; Machine Learning.</p>
+</section>
+<section class="section-space section-border">
+  <div class="container timeline">
+
+    <article class="timeline-item reveal">
+      <div class="timeline-date"><strong>2026</strong><span>Neuroscience Research</span></div>
+      <div class="timeline-marker" aria-hidden="true"></div>
+      <div class="timeline-content cosmic-timeline-card">
+        <p class="eyebrow">✦ COMPUTATIONAL NEUROSCIENCE · FLY BRAIN</p>
+        <h2>Drosophila Parkinson's Disease Neural Perturbation</h2>
+        <p class="timeline-company">Dự án: <a href="https://github.com/TanVi3001/drosophila-pd-neural-disease" target="_blank" rel="noopener noreferrer">TanVi3001/drosophila-pd-neural-disease ↗</a></p>
+        <p class="timeline-role">Vai trò: <strong>Researcher &amp; Developer</strong></p>
+        <ul class="check-list">
+          <li>Thiết kế và chạy các thí nghiệm gây nhiễu bệnh thần kinh có ràng buộc bằng chứng (evidence-constrained) trên chuyển động của ruồi giấm <em>Drosophila</em>.</li>
+          <li>Xây dựng pipeline mô phỏng cơ sinh học &amp; thần kinh với FlyGym, NeuroMechFly và MuJoCo.</li>
+          <li>Phân tích định lượng kiểu hình vận động (locomotion phenotype) và đảm bảo tái lập kết quả thực nghiệm (reproducible experiments).</li>
+        </ul>
+        <div class="tag-row"><span>Python</span><span>FlyGym</span><span>NeuroMechFly</span><span>MuJoCo</span><span>AI Research</span></div>
       </div>
-    </section>
-6:[["$","main",null,{"id":"main-content","className":"content-page content-experience","dangerouslySetInnerHTML":{"__html":"$11"}}],["$","$L12",null,{"page":"experience"}]]
+    </article>
+
+    <article class="timeline-item reveal">
+      <div class="timeline-date"><strong>2026</strong><span>MEV &amp; Systems</span></div>
+      <div class="timeline-marker" aria-hidden="true"></div>
+      <div class="timeline-content cosmic-timeline-card">
+        <p class="eyebrow">✦ BLOCKCHAIN SYSTEMS · SOLMEV RESEARCH</p>
+        <h2>Offline Sandwich Verification &amp; SolMEV Exploration</h2>
+        <p class="timeline-company">Dự án: <a href="https://github.com/TanVi3001/sandwich-verification" target="_blank" rel="noopener noreferrer">TanVi3001/sandwich-verification ↗</a></p>
+        <p class="timeline-role">Vai trò: <strong>Independent Researcher</strong></p>
+        <ul class="check-list">
+          <li>Nghiên cứu xác minh giao dịch sandwich ngoại tuyến (offline verification) với mô hình counterfactual có quản lý phiên bản.</li>
+          <li>Xây dựng bộ dữ liệu kiểm thử tổng hợp (synthetic fixtures) và luồng thu thập dữ liệu Ethereum ở chế độ chỉ đọc (read-only ingestion).</li>
+          <li>Tìm hiểu kiến trúc MEV hiệu năng cao trên hệ sinh thái Solana (SolMEV) và tối ưu hóa pipeline phân tích on-chain.</li>
+        </ul>
+        <div class="tag-row"><span>Python</span><span>MEV</span><span>Ethereum</span><span>SolMEV</span><span>Verification</span></div>
+      </div>
+    </article>
+
+    <article class="timeline-item reveal">
+      <div class="timeline-date"><strong>2025—2026</strong><span>Data &amp; Machine Learning</span></div>
+      <div class="timeline-marker" aria-hidden="true"></div>
+      <div class="timeline-content cosmic-timeline-card">
+        <p class="eyebrow">✦ DATA ANALYTICS · BI · TIME SERIES ML</p>
+        <h2>Data Warehouse, Power BI &amp; Time Series Forecasting</h2>
+        <p class="timeline-company">Dự án: DW-OLAP · PBI-Data-Analyst · cooper_price_prediction_project</p>
+        <p class="timeline-role">Vai trò: <strong>Data Analyst &amp; ML Developer</strong></p>
+        <ul class="check-list">
+          <li>Thiết kế Data Warehouse theo lược đồ sao (Star Schema), quy trình ETL và khối phân tích đa chiều OLAP (<code>DW-OLAP</code>).</li>
+          <li>Xây dựng hệ thống Dashboard Contoso trên Power BI với DAX đo lường KPI doanh thu, lợi nhuận và phân khúc khách hàng (<code>PBI-Data-Analyst</code>).</li>
+          <li>Thực nghiệm dự báo giá đồng (Copper Price Prediction) bằng các mô hình chuỗi thời gian và học sâu trên Jupyter Notebook.</li>
+        </ul>
+        <div class="tag-row"><span>Power BI</span><span>DAX</span><span>DW-OLAP</span><span>Time Series</span><span>Deep Learning</span></div>
+      </div>
+    </article>
+
+    <article class="timeline-item reveal">
+      <div class="timeline-date"><strong>2024—Nay</strong><span>UIT · VNU-HCM</span></div>
+      <div class="timeline-marker" aria-hidden="true"></div>
+      <div class="timeline-content cosmic-timeline-card">
+        <p class="eyebrow">✦ UNIVERSITY OF INFORMATION TECHNOLOGY</p>
+        <h2>Sinh viên Hệ thống Thông tin (MIS) &amp; Software Projects</h2>
+        <p class="timeline-company">Đơn vị: Trường Đại học Công nghệ Thông tin – ĐHQG TP.HCM (UIT)</p>
+        <p class="timeline-role">Chuyên ngành: <strong>Hệ thống Thông tin · Năm 3</strong></p>
+        <ul class="check-list">
+          <li>Phát triển phần mềm Desktop quản trị bán lẻ toàn diện <em>Hệ thống Quản trị Siêu thị Thông Minh</em> bằng Java &amp; Oracle SQL (<code>SieuThiThongMinh_Java</code>).</li>
+          <li>Rèn luyện nền tảng vững chắc về Cơ sở dữ liệu (MySQL, Oracle), Cấu trúc dữ liệu, Thiết kế hệ thống và Khoa học dữ liệu.</li>
+          <li>Đạt chứng chỉ Google Data Analytics Professional Certificate và VNU-EPT B1.3.</li>
+        </ul>
+        <div class="tag-row"><span>Java</span><span>Oracle SQL</span><span>MySQL</span><span>Software Engineering</span><span>UIT</span></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+6:[["$","main",null,{"id":"main-content","className":"content-page content-experience","dangerouslySetInnerHTML":{"__html":"$11"}}],"$L12"]
+13:I[966,["182","static/chunks/app/%5Bslug%5D/page-0473ab00803c0c1b.js"],"default"]
+12:["$","$L13",null,{"page":"experience"}]
 c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 8:null
-13:I[622,[],"IconMark"]
-a:{"metadata":[["$","title","0",{"children":"Học tập & nghiên cứu · Lê Tấn Vĩ"}],["$","meta","1",{"name":"description","content":"Portfolio của Lê Tấn Vĩ (@TanVi3001), sinh viên Hệ thống Thông tin tại UIT. Deep Learning, Data Analytics, Drosophila FlyGym, Power BI, DW-OLAP và MEV Research."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L13","3",{}]],"error":null,"digest":"$undefined"}
+14:I[622,[],"IconMark"]
+a:{"metadata":[["$","title","0",{"children":"Học tập & nghiên cứu · Lê Tấn Vĩ"}],["$","meta","1",{"name":"description","content":"Portfolio của Lê Tấn Vĩ (@TanVi3001), sinh viên Hệ thống Thông tin tại UIT. Deep Learning, Data Analytics, Drosophila FlyGym, Power BI, DW-OLAP và MEV Research."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L14","3",{}]],"error":null,"digest":"$undefined"}
 f:"$a:metadata"

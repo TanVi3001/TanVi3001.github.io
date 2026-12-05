@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import { ArrowUpRight, Github, Sparkles } from 'lucide-react'
-import NeuralScene from '@/components/neural-scene'
 
 const pinnedProjects = [
   {
@@ -135,8 +134,21 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-lab">
-          <NeuralScene />
-          <p className="hero-footnote">Interactive 3D Neural Observatory · đồng bộ cùng GitHub @TanVi3001</p>
+          <a
+            className="cosmic-hero-stage"
+            href="https://github.com/TanVi3001"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Cosmic 3D Neural Observatory — mở GitHub @TanVi3001"
+          >
+            <img
+              src="/assets/cosmic/neural-hero-3d.svg"
+              alt="Cosmic 3D Neural Observatory — 3D Neural Network, Solar System & 4 Spiral Galaxies"
+              width="1280"
+              height="1080"
+            />
+          </a>
+          <p className="hero-footnote">Cosmic 3D Neural Observatory · đồng bộ 1:1 cùng GitHub @TanVi3001</p>
         </div>
       </section>
 
